@@ -23,8 +23,8 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Install Newman and reporters
-        run: npm install -g newman newman-reporter-junit
+      - name: Install Newman
+        run: npm install -g newman
 
       - name: Run DDT collection with Newman
         run: >
