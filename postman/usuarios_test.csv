@@ -1,0 +1,4 @@
+userId,expectedStatus
+1,200
+2,200
+99999,404
