@@ -43,8 +43,9 @@ jobs:
 
       - name: Write JUnit summary to Job Summary
         if: always()
-        shell: python3
+        shell: bash
         run: |
+          python3 - <<'EOF'
           import os
           import xml.etree.ElementTree as ET
 
@@ -71,3 +72,4 @@ jobs:
           ]
           with open(summary_path, "a", encoding="utf-8") as f:
               f.write("\n".join(lines) + "\n")
+          EOF
